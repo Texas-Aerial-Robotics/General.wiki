@@ -5,16 +5,16 @@ Here are some FAQs and general information for each subteam
 ## [Computer Vision](https://github.com/Texas-Aerial-Robotics/General/wiki/Computer-Vision)
 
 
-## Controls
+## [Controls](https://github.com/Texas-Aerial-Robotics/General/wiki/Controls)
 
 
-## Computations
+## [Computations](https://github.com/Texas-Aerial-Robotics/General/wiki/Compuations)
 
 
-## Hardware
+## [Hardware](https://github.com/Texas-Aerial-Robotics/General/wiki/Hardware)
 
 
-## Business
+## [Business](https://github.com/Texas-Aerial-Robotics/General/wiki/Business)
 
 
-## Other
+## [Other](https://github.com/Texas-Aerial-Robotics/General/wiki/Other)
