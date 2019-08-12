@@ -1,4 +1,4 @@
-The Controls subteam works with the various sensors on the drone for localization, obstacle avoidance, and networking/communication. Some of the tasks that we work on are networking Jetsons with an Android device, developing an obstacle avoidance algorithm, and writing the main flight code.
+The Controls subteam works with various sensors and develops software to run on the drone. Some of the things we work on are sensor integration, flight code development, working with the flight controller and on-board computer, modifying Arducopter parameters, and anything related to drone movement.
 
 ## General information
 
